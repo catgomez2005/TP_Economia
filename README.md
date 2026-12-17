@@ -66,7 +66,6 @@ La planilla está organizada por etapas del análisis:
  
 ## Integrantes
  
-- Martín Francisco Bianchimano
 - Andrés Iván Burcheri Voet
 - Victoria Cisneros
 - Leandro Alberto Viera Villalba
